@@ -468,11 +468,11 @@ export default function Home() {
 
             <div className="team">
 
-              <div>Antonio Henzo</div>
-              <div>Everson</div>
-              <div>Emerson Luiz</div>
+              <div>Emmanuel Luís</div>
+              <div>Enzo Antônio</div>
+              <div>Everson José</div>
               <div>Gabriel Eduardo</div>
-              <div>José Alanberg</div>
+              <div>José Allamberg</div>
               <div>Marcelo Barbosa</div>
 
             </div>
